@@ -1,0 +1,12 @@
+# Sign Language Recognition - ASL Alphabet A-Z
+# Tested on Python 3.12 with:
+#   opencv-python==5.0.0.93, mediapipe==1.0.1, numpy==2.5.3,
+#   scikit-learn==1.10.0, pillow==12.3.0, pyttsx3==2.99
+# Also compatible with Python 3.9-3.12 and MediaPipe 0.10.x or 1.x.
+
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+numpy>=1.26.0
+scikit-learn>=1.4.0
+pillow>=10.0.0
+pyttsx3>=2.90
